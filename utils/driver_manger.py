@@ -3,11 +3,9 @@ from selenium.webdriver.chrome.service import Service
 from selenium.webdriver.chrome.options import Options
 from webdriver_manager.chrome import ChromeDriverManager
 
-def get_selenium_driver(headless=True):
+def get_selenium_driver():
     options = Options()
-    if headless:
-        options.add_argument("--headless")
     options.add_argument("--start-maximized")
-    
-    driver = webdriver.Chrome(service=Service(ChromeDriverManager().install()), options=options)
+    service = Service(ChromeDriverManager().install())
+    driver = webdriver.Chrome(service=service, options=options)
     return driver
