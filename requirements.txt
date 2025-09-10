@@ -1,0 +1,7 @@
+pytest>=8.0
+pytest-bdd>=8.0
+selenium>=4.35
+playwright>=1.55
+pytest-xdist>=3.2       # optional, for parallel execution
+pytest-html>=3.2        # optional, for HTML reports
+allure-pytest>=2.13.8   # optional, for Allure reports
